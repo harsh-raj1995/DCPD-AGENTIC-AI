@@ -1,0 +1,11 @@
+pandas
+numpy
+ipykernel
+ddgs
+langchain
+langchain-groq
+langchain-core
+python-dotenv
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
