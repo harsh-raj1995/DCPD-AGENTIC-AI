@@ -10,3 +10,5 @@ langchain-huggingface
 sentence-transformers
 langchain-text-splitters
 pydantic
+langgraph
+pypdf
